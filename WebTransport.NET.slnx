@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/WebTransport.NET/WebTransport.NET.csproj" />
+  <Project Path="samples/Echo/Echo.csproj" />
+  <Project Path="tests/Checks/Checks.csproj" />
+</Solution>

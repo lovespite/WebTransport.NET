@@ -1,0 +1,6 @@
+# Third-party notices
+
+- [Microsoft MsQuic C# bindings, v2.6.5](https://github.com/microsoft/msquic/tree/v2.6.5/src/cs/lib) are included in [ThirdParty/MsQuic](src/WebTransport.NET/ThirdParty/MsQuic) under the [Microsoft MIT license](src/WebTransport.NET/ThirdParty/MsQuic/LICENSE).
+- [Huffman.cs from dotnet/runtime v11.0.1](https://github.com/dotnet/runtime/blob/v11.0.1/src/libraries/Common/src/System/Net/Http/aspnetcore/Http2/Hpack/Huffman.cs) is included in [ThirdParty](src/WebTransport.NET/ThirdParty) under the [.NET Foundation MIT license](src/WebTransport.NET/ThirdParty/DOTNET-LICENSE). The namespace and exception types were adapted to this library.
+- The macOS build script downloads [MsQuic 2.6.5](https://github.com/microsoft/msquic/tree/v2.6.5) and its [OpenSSL submodule revision](https://github.com/openssl/openssl/tree/453eaaa9e6bb1304730abacfbb73d51868cb6ab9) locally. Before redistributing native builds, include the applicable licenses and notices, including [MsQuic](https://github.com/microsoft/msquic/blob/v2.6.5/LICENSE) and [OpenSSL](https://github.com/openssl/openssl/blob/453eaaa9e6bb1304730abacfbb73d51868cb6ab9/LICENSE.txt).
+- The browser test uses [Playwright](https://github.com/microsoft/playwright) under Apache-2.0. Its dependencies and browser executables are installed separately.

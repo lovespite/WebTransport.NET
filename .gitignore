@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+.idea/
+.DS_Store
+native/
+artifacts/
+node_modules/
+*.user
+*.key
+*.pem
+*.crt
+*.pfx
+*.p12
+*.log
+.env
